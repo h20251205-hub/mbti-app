@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;750&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Pretendard", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Print utilities to style the simulated client print layout beautifully */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+  #mbti-selector-card,
+  #field-selector-card,
+  #header-banner-buttons {
+    display: none !important;
+  }
+}
